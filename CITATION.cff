@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: torchesnufft
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Lütjen
+    given-names: Tom
+    email: tom.luetjen@icloud.com
+abstract: "A differentiable implementation of the non-uniform fast Fourier transform with an exponential of semicircle kernel in PyTorch."
+repository-code: "https://github.com/tomluetjen/torchesnufft"
+url: "https://pypi.org/project/torchesnufft/"
+doi: "10.5281/zenodo.21932575"
+license: MIT
+version: 0.2.0
+date-released: "2026-12-28"
+keywords:
+  - pytorch
+  - fft
+  - mri
